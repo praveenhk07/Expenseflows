@@ -70,8 +70,11 @@ client/
 Manually exercise registration and login, opening balances, income/expense updates, both directions of khata entries with and without wallet effects, insufficient-funds rejection, transfer between distinct accounts, edits/deletes and reversals, user-scoped access, date/type/category/account/party/search filters, budget progress, monthly analytics, and the URL-encoded WhatsApp reminder. An account cannot be debited below zero by a new money-out transaction; transfer entries do not count as income or expense.
 
 
-
-
+# AI development experience –using Code0.
+I used Code0 to explore unfamiliar parts of the codebase and quickly find the files and functions related to a feature.
+I used it to trace how changes flow across the app, such as from the user interface through the API and data layer.
+I worked with Code0 to implement and refine features or bug fixes, keeping changes focused on the existing code patterns.
+I used it to investigate errors and validate changes, including identifying relevant tests and reviewing the resulting code.
 
 
 ## Notes
