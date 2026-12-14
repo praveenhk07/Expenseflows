@@ -19,6 +19,39 @@ client/
   src/pages/        Auth, overview, Khatabook, passbook, analytics, accounts
 ```
 
+
+## Technologies Used
+
+### Frontend
+- React.js
+- React Router
+- Vite
+- JavaScript (ES6+)
+- CSS3
+
+### Backend
+- Node.js
+- Express.js
+- JWT Authentication
+- Express Middleware
+
+### Database
+- MongoDB
+- Mongoose ODM
+
+### Development Tools
+- Git & GitHub
+- npm
+- MongoDB Compass
+- VS Code
+
+### API & Security
+- RESTful APIs
+- JSON Web Tokens (JWT)
+- CORS
+- Environment Variables (.env)
+
+
 ## Requirements and setup
 
 - Node.js 20 or newer and npm.
@@ -35,6 +68,11 @@ client/
 - `npm --prefix client run build` — creates the production client bundle in `client/dist`.
 
 Manually exercise registration and login, opening balances, income/expense updates, both directions of khata entries with and without wallet effects, insufficient-funds rejection, transfer between distinct accounts, edits/deletes and reversals, user-scoped access, date/type/category/account/party/search filters, budget progress, monthly analytics, and the URL-encoded WhatsApp reminder. An account cannot be debited below zero by a new money-out transaction; transfer entries do not count as income or expense.
+
+
+
+
+
 
 ## Notes
 
